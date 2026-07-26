@@ -1,0 +1,15 @@
+[package]
+name = "tui-widgets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+chrono.workspace = true
+docker-domain.workspace = true
+ratatui.workspace = true
+tui-core.workspace = true

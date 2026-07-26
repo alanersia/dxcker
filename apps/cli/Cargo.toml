@@ -1,0 +1,30 @@
+[package]
+name = "dxcker"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+description = "A keyboard-first Docker operations cockpit"
+readme = "../../README.md"
+
+[dependencies]
+anyhow.workspace = true
+app-config.workspace = true
+clap.workspace = true
+crossterm.workspace = true
+docker-actions.workspace = true
+docker-client.workspace = true
+docker-domain.workspace = true
+docker-events.workspace = true
+docker-logs.workspace = true
+docker-stats.workspace = true
+futures.workspace = true
+ratatui.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tui-core.workspace = true
+tui-widgets.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "docker-client"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+bollard.workspace = true
+chrono.workspace = true
+docker-domain.workspace = true
+futures.workspace = true
+thiserror.workspace = true

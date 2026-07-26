@@ -1,0 +1,38 @@
+[workspace]
+members = ["apps/cli", "crates/*"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+authors = ["Muhammad Fadlan Al Farizi"]
+license = "MIT"
+repository = "https://github.com/alanersia/dxcker"
+publish = false
+
+[workspace.dependencies]
+anyhow = "1.0.104"
+bollard = "0.21.0"
+chrono = { version = "0.4.45", features = ["serde"] }
+clap = { version = "4.6.4", features = ["derive", "env"] }
+crossterm = { version = "0.29.0", features = ["event-stream"] }
+futures = "0.3.33"
+ratatui = { version = "0.30.2", default-features = false, features = ["crossterm_0_29", "layout-cache"] }
+serde = { version = "1.0.229", features = ["derive"] }
+thiserror = "2.0.19"
+tokio = { version = "1.53.1", features = ["macros", "rt-multi-thread", "signal", "sync", "time"] }
+toml = "1.1.3"
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+
+app-config = { path = "crates/app-config" }
+docker-actions = { path = "crates/docker-actions" }
+docker-client = { path = "crates/docker-client" }
+docker-domain = { path = "crates/docker-domain" }
+docker-events = { path = "crates/docker-events" }
+docker-logs = { path = "crates/docker-logs" }
+docker-projects = { path = "crates/docker-projects" }
+docker-stats = { path = "crates/docker-stats" }
+tui-core = { path = "crates/tui-core" }
+tui-widgets = { path = "crates/tui-widgets" }
